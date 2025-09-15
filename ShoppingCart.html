@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //PART 1
+
+        //Task 1
+        function welcomeMessage(){
+            console.log("Welcome to the Shopping Cart!");
+
+        }
+        //Task 2 
+        function showCartCount(){
+            let apples = 3;
+            let bananas = 5;
+            let total = apples + bananas;
+            console.log(total);
+        }
+
+        //Task 3 
+        welcomeMessage();
+        showCartCount();
+
+        //PART 2
+
+        //Task 1
+        function addItem(item = "Unknown Item", quantity = 1){
+            console.log(`Added ${quantity} ${item}(s) to the cart.`);
+        }
+        //Task 2
+        addItem("Apple", 5);
+        addItem("Banana", 2);
+        addItem("Mango", 7);
+        
+        addItem(); // Task 3
+
+        //PART 3
+
+        //Task 1
+        function calculateDiscount(price){
+            return price * 0.8;
+        }
+        //Task 2
+        let discountedPrice = calculateDiscount(100);
+        console.log(discountedPrice);
+
+        //Task 3
+        function isFreeShipping(total){
+            return total > 50;
+        }
+        //Task 4
+        console.log(isFreeShipping((60)));
+        console.log(isFreeShipping((40)));
+
+        //PART 4
+
+        //Task 1
+        function multiplyPrice(price, quantity){
+            return price * quantity;
+        }
+        //Task 2
+        function checkout(price, quantity){
+            let subTotal = multiplyPrice(price, quantity);
+            let total = subTotal * 1.08;
+            return total;
+        }
+        //Task 3
+        console.log(checkout(20, 3));
+
+        //PART 5
+
+        //Task 1
+        let storeName = "FreshMart";
+
+        //Task 2
+        function printStore(){
+            console.log(storeName);
+            let section = "Produce";
+            console.log(section);
+        }
+        printStore();
+
+        //Task 3
+        // console.log(section);
+
+        //Task 4
+        /*
+        My observation about the Scope is:
+        The variable 'section', if you put an single-comment in it,
+        it will be undefined, if you call it without the single-comment
+        it will cause an error
+        because it is declared inside the function
+        'printStore' and cannot be accessed outside its scope.
+        */
+
+        //PART 6
+        console.log(cartTotal);
+        var cartTotal = 100;
+        console.log(cartTotal);    
+    </script>
+</body>
+</html>

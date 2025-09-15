@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //For In Loop
+       const song = {
+            title: "Hugno",
+            author: "Jessehr Tan",
+            
+            yearRealeased: 2025,
+            genre: "Ballad"
+            };
+            for (let key in song) {
+            console.log(`${key}: ${song[key]}`);
+        }
+    </script> 
+    
+</body>
+</html>
+
+<script>
+    //For Of Loop
+    let Artists = {
+        Jessie: ["Beatles", "Queen", "Nirvana"],
+        Jessehr: ["Metallica", "Iron Maiden", "Megadeth"],
+        Jesse: ["Eraserheads", "Parokya ni Edgar", "Rivermaya"]
+    };
+
+    for (let artist in Artists) {
+        console.log(artist + "'s favorite Bands:");
+        for (let band of Artists[artist]) {
+            console.log(" - " + band);
+        }
+    }
+</script>

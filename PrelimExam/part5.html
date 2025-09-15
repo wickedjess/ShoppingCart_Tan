@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part 5</title>
+</head>
+<body>
+    <script>
+        let age = parseFloat(prompt("Enter your age: "));
+        let membershipStatus = (prompt("Member or not?: Yes/No"));
+        let ticket = "";
+
+       
+        if(age < 12){
+            ticket ="ticket is $5";
+        }else if(age >= 12 && age == 17){
+            ticket ="ticket is $8";
+        }else if(age >= 18  && age == 59){
+            ticket ="ticket is $12";
+        }else{
+            ticket = ("ticket is $6 (senior discount)");
+        }
+        if(membershipStatus === 'Yes'){
+            ticket = ticket + "you have a 20% discount"; 
+        }
+      console.log(ticket);
+    </script>
+    
+</body>
+</html>
